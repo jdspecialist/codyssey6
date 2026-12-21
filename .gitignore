@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
@@ -221,3 +222,23 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+=======
+@"
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+env/
+data/*.jsonl
+*.tmp
+export.csv
+backup_*.zip
+.DS_Store
+Thumbs.db
+"@ | Out-File -FilePath .gitignore -Encoding utf8
+>>>>>>> ed1c742 (feat: add CLI budget_app with streaming, decorators, and atomic storage)
